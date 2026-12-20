@@ -11,3 +11,4 @@ node_modules/
 dist/
 target/
 build-log.txt
+cred

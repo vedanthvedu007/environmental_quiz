@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+node_modules/
+dist/
+target/
+build-log.txt
